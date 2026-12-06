@@ -1,0 +1,36 @@
+From MAILER-DAEMON Thu Dec  3 19:15:36 2026
+From: sam@example.com
+To: sales@ourco.example
+Subject: Re: retainer
+Date: Tue, 01 Dec 2026 10:00:00 +0000
+Message-ID: <m0@example.test>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+synthetic
+
+From MAILER-DAEMON Thu Dec  3 19:15:36 2026
+From: stranger@unknown.example
+To: sales@ourco.example
+Subject: hello
+Date: Wed, 02 Dec 2026 10:00:00 +0000
+Message-ID: <m1@example.test>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+synthetic
+
+From MAILER-DAEMON Thu Dec  3 19:15:36 2026
+From: sales@ourco.example
+To: lee@example.org
+Subject: Brand refresh proposal
+Date: Thu, 03 Dec 2026 10:00:00 +0000
+Message-ID: <m2@example.test>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+synthetic
+

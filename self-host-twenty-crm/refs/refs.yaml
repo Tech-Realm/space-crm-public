@@ -1,0 +1,3 @@
+refs:
+  - {url: "https://twenty.com/developers/section/self-hosting/docker-compose", rights: "public docs, referenced"}
+  - {url: "https://github.com/twentyhq/twenty", rights: "upstream NOASSERTION, referenced not copied"}

@@ -1,0 +1,105 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.18
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:26:54",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "mbox",
+        "run": "r_0d9251e49f",
+        "secs": 0.18
+      },
+      {
+        "at": "2026-12-04T10:11:02",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "mbox",
+        "run": "r_bd9750197e",
+        "secs": 0.12
+      },
+      {
+        "at": "2026-12-04T17:56:14",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "mbox",
+        "run": "r_dde84ddd73",
+        "secs": 0.32
+      },
+      {
+        "at": "2026-12-04T17:56:15",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "mbox",
+        "run": "r_0f1316cc60",
+        "secs": 0.27
+      },
+      {
+        "at": "2026-12-04T17:56:15",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "mbox",
+        "run": "r_1c4b5fad2d",
+        "secs": 0.16
+      },
+      {
+        "at": "2026-12-04T18:07:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "mbox",
+        "run": "r_199af5f51d",
+        "secs": 0.11
+      },
+      {
+        "at": "2026-12-04T18:08:00",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "mbox",
+        "run": "r_f97fc71197",
+        "secs": 0.11
+      },
+      {
+        "at": "2026-12-04T18:08:00",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "mbox",
+        "run": "r_17888a598f",
+        "secs": 0.15
+      },
+      {
+        "at": "2026-12-06T14:50:12",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "mbox",
+        "run": "r_f9188fc325",
+        "secs": 0.23
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 1,
+    "reliability": {
+      "ok": 9,
+      "total": 9
+    },
+    "route": "mbox",
+    "run": "r_f9188fc325",
+    "secs": 0.23,
+    "total": 1
+  }
+}

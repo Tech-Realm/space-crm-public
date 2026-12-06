@@ -1,0 +1,29 @@
+# NocoDB (Sustainable Use License since 2026-01: source-available, NOT OSI open source). Our glue only.
+services:
+  nocodb:
+    image: nocodb/nocodb:2026.11.0
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8081:8080"
+    environment:
+      NC_DB: ${NC_DB_URL}
+      NC_AUTH_JWT_SECRET: ${NC_JWT_SECRET}
+    volumes:
+      - nc-data:/usr/app/data
+    depends_on: [db]
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:8080/api/v1/health"]
+      interval: 10s
+      retries: 20
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: nocodb
+      POSTGRES_PASSWORD: ${NC_PG_PASSWORD}
+      POSTGRES_DB: nocodb
+    volumes:
+      - db-data:/var/lib/postgresql/data
+volumes:
+  nc-data:
+  db-data:

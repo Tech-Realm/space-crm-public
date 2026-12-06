@@ -1,0 +1,3 @@
+refs:
+  - {url: "https://docs.python.org/3/library/mailbox.html", rights: "public docs, referenced"}
+  - {url: "https://docs.python.org/3/library/imaplib.html", rights: "public docs, referenced"}

@@ -1,0 +1,8 @@
+# Run with the pack folder as the working directory (lp pack check does this).
+checks:
+  - name: board-renders-all-stages
+    run: "mkdir -p outcome/out && python3 code/crm_board.py outcome/fixtures/deals-export.csv outcome/out/board.html && grep -o 'data-stage=' outcome/out/board.html | wc -l | tr -d ' '"
+    expect_stdout: "6"
+  - name: cards-present
+    run: "grep -c 'class=\"card\"' outcome/out/board.html"
+    expect_stdout: "1"

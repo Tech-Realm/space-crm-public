@@ -1,0 +1,45 @@
+# Twenty CRM (AGPL-3.0 core + commercial EE files). Our glue: pinned tags, localhost ports, env names only.
+services:
+  server:
+    image: twentycrm/twenty:v2.66.2
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      PG_DATABASE_URL: ${TWENTY_PG_URL}
+      REDIS_URL: redis://redis:6379
+      SERVER_URL: ${TWENTY_SERVER_URL}
+      APP_SECRET: ${TWENTY_APP_SECRET}
+    volumes:
+      - server-local-data:/app/packages/twenty-server/.local-storage
+    depends_on: [db, redis]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:3000/healthz"]
+      interval: 10s
+      retries: 20
+  worker:
+    image: twentycrm/twenty:v2.66.2
+    restart: unless-stopped
+    command: ["yarn", "worker:prod"]
+    environment:
+      PG_DATABASE_URL: ${TWENTY_PG_URL}
+      REDIS_URL: redis://redis:6379
+      SERVER_URL: ${TWENTY_SERVER_URL}
+      APP_SECRET: ${TWENTY_APP_SECRET}
+      DISABLE_DB_MIGRATIONS: "true"
+    depends_on: [server]
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: twenty
+      POSTGRES_PASSWORD: ${TWENTY_PG_PASSWORD}
+      POSTGRES_DB: default
+    volumes:
+      - db-data:/var/lib/postgresql/data
+  redis:
+    image: valkey/valkey:9.2.1
+    restart: unless-stopped
+volumes:
+  db-data:
+  server-local-data:

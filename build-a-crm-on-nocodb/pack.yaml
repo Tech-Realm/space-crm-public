@@ -1,0 +1,35 @@
+name: build-a-crm-on-nocodb
+version: 1.0.0
+category: enterprise
+summary: "Build a lightweight CRM base on NocoDB (Postgres) with contacts/deals tables (source-available licence, flagged)"
+needs: {env: [NC_DB_URL, NC_JWT_SECRET, NC_PG_PASSWORD], tools: [python3, docker]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own glue/config/code (TechRealm), MIT; upstream projects are referenced by URL under their own licences; fixtures are synthetic"
+status: untested
+public_candidate: true
+level: L0
+verification: L0
+level_note: "config/glue checks pass locally (not recorded as outcome verification); the upstream boot (code/boot_check.sh or install.sh) has not been run here (docker daemon not running on the author Mac)"
+outcome_id: self-host-crm
+outcome: "A spreadsheet-style CRM (Contacts, Deals with a stage field and Kanban view) that non-developers can edit, with CSV export."
+inputs: "see spec/SPEC.md Steps; synthetic examples in outcome/fixtures"
+tools: "python3, docker"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+verification_checks: "compose-glue-lints; linter-rejects-bad-compose; boot-script-parses (+ rubric: manual boot evidence)"
+evidence: "none yet"
+reliability: "0/0"
+cost: "not measured"
+compatibility: "macOS 15 (author machine), Python 3.9+ stdlib; Docker Engine 24+ with compose v2 for the boot"
+upstream:
+  - {repo: "https://github.com/nocodb/nocodb", license: "NOASSERTION", version: "2026.11.0", license_detail: "Sustainable Use License (2026-01-29)", license_flag: "source-available"}
+routes:
+  - id: self-host-docker
+    cost: local
+    run: "bash code/boot_check.sh"
+    needs: {tools: [docker], env: []}
+    note: "self-hosted on the homelab/VPS; open-source base, no licence fee; needs a .env next to the compose with the pack's needs.env names filled from the vault"
+paid_required: false
+own_route: self-host-docker
+authored_by: agent:content

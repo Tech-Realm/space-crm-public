@@ -1,0 +1,9 @@
+id: crm-public
+title: "CRM (contacts, pipeline, activities, email sync) (public packs)"
+category: enterprise
+category_title: "Enterprise & templates"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the crm space: 6 complete public packs."
+license: MIT
+env: [ESPOCRM_ADMIN_PASSWORD, ESPOCRM_DB_PASSWORD, ESPOCRM_DB_ROOT_PASSWORD, ESPOCRM_SITE_URL, NC_DB_URL, NC_JWT_SECRET, NC_PG_PASSWORD, TWENTY_APP_SECRET, TWENTY_PG_PASSWORD, TWENTY_PG_URL, TWENTY_SERVER_URL]

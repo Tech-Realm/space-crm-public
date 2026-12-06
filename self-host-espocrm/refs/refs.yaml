@@ -1,0 +1,4 @@
+refs:
+  - {url: "https://docs.espocrm.com/administration/docker/installation/", rights: "public docs, referenced"}
+  - {url: "https://github.com/espocrm/espocrm", rights: "upstream AGPL-3.0, referenced not copied"}
+  - {url: "https://github.com/salesagility/SuiteCRM", rights: "upstream AGPL-3.0, referenced not copied"}

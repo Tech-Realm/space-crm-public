@@ -1,0 +1,3 @@
+refs:
+  - {url: "https://ui.shadcn.com/docs/theming", rights: "public docs, referenced"}
+  - {url: "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout", rights: "public docs, referenced"}

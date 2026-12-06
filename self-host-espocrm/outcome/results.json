@@ -1,0 +1,96 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.13
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T10:11:01",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-host-docker",
+        "run": "r_6f64323444",
+        "secs": 0.11
+      },
+      {
+        "at": "2026-12-04T17:56:13",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-host-docker",
+        "run": "r_e73ee4e122",
+        "secs": 0.14
+      },
+      {
+        "at": "2026-12-04T17:56:14",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-host-docker",
+        "run": "r_eaa4517eae",
+        "secs": 0.14
+      },
+      {
+        "at": "2026-12-04T17:56:14",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-host-docker",
+        "run": "r_e83346810e",
+        "secs": 0.11
+      },
+      {
+        "at": "2026-12-04T18:07:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-host-docker",
+        "run": "r_e0fd751714",
+        "secs": 0.16
+      },
+      {
+        "at": "2026-12-04T18:07:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-host-docker",
+        "run": "r_3f5c7955de",
+        "secs": 0.13
+      },
+      {
+        "at": "2026-12-04T18:07:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-host-docker",
+        "run": "r_b31beecce7",
+        "secs": 0.14
+      },
+      {
+        "at": "2026-12-06T14:50:11",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-host-docker",
+        "run": "r_9c2e8e4a0c",
+        "secs": 0.09
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 3,
+    "reliability": {
+      "ok": 8,
+      "total": 8
+    },
+    "route": "self-host-docker",
+    "run": "r_9c2e8e4a0c",
+    "secs": 0.09,
+    "total": 3
+  }
+}

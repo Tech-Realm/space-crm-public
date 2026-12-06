@@ -1,0 +1,3 @@
+refs:
+  - {url: "https://nocodb.com/docs/self-hosting/installation/docker-compose", rights: "public docs, referenced"}
+  - {url: "https://github.com/nocodb/nocodb", rights: "upstream NOASSERTION, referenced not copied"}

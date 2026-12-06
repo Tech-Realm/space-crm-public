@@ -1,0 +1,34 @@
+# EspoCRM (AGPL-3.0). Our glue: pinned tags, localhost port, env names only.
+services:
+  espocrm:
+    image: espocrm/espocrm:10.1.5
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:80"
+    environment:
+      ESPOCRM_DATABASE_HOST: mariadb
+      ESPOCRM_DATABASE_USER: espocrm
+      ESPOCRM_DATABASE_PASSWORD: ${ESPOCRM_DB_PASSWORD}
+      ESPOCRM_ADMIN_USERNAME: admin
+      ESPOCRM_ADMIN_PASSWORD: ${ESPOCRM_ADMIN_PASSWORD}
+      ESPOCRM_SITE_URL: ${ESPOCRM_SITE_URL}
+    volumes:
+      - espocrm:/var/www/html
+    depends_on: [mariadb]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost/api/v1/App/user"]
+      interval: 15s
+      retries: 20
+  mariadb:
+    image: mariadb:11.4
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: espocrm
+      MARIADB_USER: espocrm
+      MARIADB_PASSWORD: ${ESPOCRM_DB_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${ESPOCRM_DB_ROOT_PASSWORD}
+    volumes:
+      - mariadb:/var/lib/mysql
+volumes:
+  espocrm:
+  mariadb:
